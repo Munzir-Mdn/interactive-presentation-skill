@@ -1,0 +1,4 @@
+# PowerPoint
+Manual: Design → Slide Size → Widescreen. Insert → Shapes → Rectangle; tambah butang. Ctrl+K → Place in This Document → pilih destinasi. Salin menu ke slide lain, tukar penanda aktif. View → Slide Master untuk latar bersama; letakkan butang pada slide biasa jika perlu. Insert → Shapes → Action Buttons untuk Previous/Home/Next. F5 untuk ujian. Kiosk jika diminta: Slide Show → Set Up Slide Show → Browsed at a kiosk.
+
+Automasi jika tersedia: cipta semua slide, bina shape editable, tetapkan tindakan klik ke objek slide destinasi (contoh python-pptx: shape.click_action.target_slide = slides[j]). Simpan PPTX. Semak hubungan XML dan destinasi yang wujud, render untuk visual, uji klik dalam PowerPoint jika tersedia. Jangan hanya menukar sambungan .pptx kepada .potx; gunakan format template sebenar atau Save As dalam PowerPoint.
